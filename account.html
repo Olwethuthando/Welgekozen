@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self' https://formsubmit.co; frame-src https://www.google.com https://maps.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>My bookings · Welgekozen Country Lodge</title>
+<meta name="description" content="Your Welgekozen bookings.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Welgekozen Country Lodge – home"><svg viewBox="20 0 60 72" aria-hidden="true" focusable="false"><path fill="currentColor" d="M50.0 2.0L54.4 14.2L45.6 14.2ZM50.0 11.0L55.6 23.1L44.4 23.1ZM50.0 20.0L56.8 32.1L43.2 32.1ZM50.0 29.0L58.0 41.1L42.0 41.1ZM48.7 40.2h2.6V47.0h-2.6ZM36.0 11.0L39.4 20.7L32.6 20.7ZM36.0 18.2L40.4 27.9L31.6 27.9ZM36.0 25.4L41.3 35.1L30.7 35.1ZM36.0 32.6L42.2 42.3L29.8 42.3ZM34.7 41.6h2.6V47.0h-2.6ZM64.0 11.0L67.4 20.7L60.6 20.7ZM64.0 18.2L68.4 27.9L59.6 27.9ZM64.0 25.4L69.3 35.1L58.7 35.1ZM64.0 32.6L70.2 42.3L57.8 42.3ZM62.7 41.6h2.6V47.0h-2.6Z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" d="M25 47H75V69H25Z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M25 55c13-5 23 3 36-2s14-3 14-3M33 69c9-7 20-5 31-9s11-2 11-2M27 62c9-3 16-1 23-3"/></svg><span class="lt"><span class="w">WELGEKOZEN</span><span class="s">COUNTRY LODGE</span></span></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="day-visits.html">Day visits</a><a href="events.html">Weddings &amp; events</a><a href="dining.html">Dining &amp; bar</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="account.html" class="m-only" aria-current="page">My bookings</a></nav>
+    <div class="head-cta">
+      <a href="account.html" class="head-link">My bookings</a>
+      <a href="book.html" class="btn btn-gold btn-sm">Book now</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-top"><div class="wrap"><span class="kicker">Guest area</span><h1 id="pageTitle">My bookings</h1><p class="lead" id="pageLead">Log in to see your reservations and change your password, or look up a booking with its reference number.</p></div></section>
+
+<section><div class="wrap">
+
+  <!-- Logged out -->
+  <div id="authView" class="auth-grid">
+    <div class="card">
+      <div class="tabs" role="tablist"><button class="tab" data-auth="login" aria-selected="true">Log in</button><button class="tab" data-auth="register" aria-selected="false">Create account</button></div>
+      <form id="loginForm" novalidate>
+        <div class="grid">
+          <div class="field full"><label for="l-email">Email</label><input type="email" id="l-email" name="email" autocomplete="username" maxlength="254" required></div>
+          <div class="field full"><label for="l-pw">Password</label><input type="password" id="l-pw" name="password" autocomplete="current-password" maxlength="128" required></div>
+        </div>
+        <div class="form-actions"><button class="btn btn-dark" type="submit">Log in</button></div>
+        <p class="note">After 3 wrong passwords your account is locked for your protection. The lodge can unlock it for you.</p>
+        <div class="al" role="alert"></div>
+      </form>
+      <form id="regForm" novalidate hidden>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="grid">
+          <div class="field full"><label for="r-name">Full name</label><input type="text" id="r-name" name="name" autocomplete="name" maxlength="80"><span class="msg"></span></div>
+          <div class="field"><label for="r-email">Email</label><input type="email" id="r-email" name="email" autocomplete="email" maxlength="254"><span class="msg"></span></div>
+          <div class="field"><label for="r-phone">Mobile</label><input type="tel" id="r-phone" name="phone" autocomplete="tel" maxlength="20"><span class="msg"></span></div>
+          <div class="field"><label for="r-pw">Password</label><input type="password" id="r-pw" name="password" autocomplete="new-password" maxlength="128"><span class="msg"></span></div>
+          <div class="field"><label for="r-pw2">Confirm password</label><input type="password" id="r-pw2" name="confirm" autocomplete="new-password" maxlength="128"><span class="msg"></span></div>
+        </div>
+        <p class="note">At least 8 characters with letters and a number.</p>
+        <div class="form-actions"><button class="btn btn-dark" type="submit">Create account</button></div>
+        <div class="al" role="alert"></div>
+      </form>
+    </div>
+
+    <div class="card" id="lookup">
+      <h3>Find a booking</h3>
+      <p class="note">Booked as a guest? Enter your reference number and the email you used.</p>
+      <form id="lookupForm" novalidate>
+        <div class="grid">
+          <div class="field"><label for="k-ref">Reference</label><input type="text" id="k-ref" name="ref" maxlength="20" placeholder="WK-DV-XXXXXX" autocapitalize="characters"></div>
+          <div class="field"><label for="k-email">Email</label><input type="email" id="k-email" name="email" maxlength="254"></div>
+        </div>
+        <div class="form-actions"><button class="btn btn-line" type="submit">Find booking</button></div>
+        <div class="al" role="alert"></div>
+      </form>
+      <div id="lookupResult" class="bk-list"></div>
+    </div>
+  </div>
+
+  <!-- Logged in -->
+  <div id="meView" class="auth-grid" hidden>
+    <div class="card">
+      <div class="sec-head"><h3>Your reservations</h3><a href="index.html#book" class="btn btn-dark btn-sm">New booking</a></div>
+      <div id="myList" class="bk-list"></div>
+    </div>
+    <div>
+      <div class="card">
+        <h3>Change password</h3>
+        <form id="pwForm" novalidate>
+          <div class="grid">
+            <div class="field full"><label for="p-cur">Current password</label><input type="password" id="p-cur" name="current" autocomplete="current-password" maxlength="128"></div>
+            <div class="field"><label for="p-new">New password</label><input type="password" id="p-new" name="next" autocomplete="new-password" maxlength="128"></div>
+            <div class="field"><label for="p-new2">Confirm new</label><input type="password" id="p-new2" name="confirm" autocomplete="new-password" maxlength="128"></div>
+          </div>
+          <div class="form-actions"><button class="btn btn-dark" type="submit">Update password</button></div>
+          <div class="al" role="alert"></div>
+        </form>
+      </div>
+      <p class="form-actions"><button class="btn btn-line" id="logoutBtn">Log out</button></p>
+    </div>
+  </div>
+
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="tagline">Less rush, more sunsets. Your countryside escape starts here.</p>
+    <div class="foot-main">
+      <a href="index.html" class="logo logo-stack" aria-label="Welgekozen Country Lodge – home"><svg viewBox="20 0 60 72" aria-hidden="true" focusable="false"><path fill="currentColor" d="M50.0 2.0L54.4 14.2L45.6 14.2ZM50.0 11.0L55.6 23.1L44.4 23.1ZM50.0 20.0L56.8 32.1L43.2 32.1ZM50.0 29.0L58.0 41.1L42.0 41.1ZM48.7 40.2h2.6V47.0h-2.6ZM36.0 11.0L39.4 20.7L32.6 20.7ZM36.0 18.2L40.4 27.9L31.6 27.9ZM36.0 25.4L41.3 35.1L30.7 35.1ZM36.0 32.6L42.2 42.3L29.8 42.3ZM34.7 41.6h2.6V47.0h-2.6ZM64.0 11.0L67.4 20.7L60.6 20.7ZM64.0 18.2L68.4 27.9L59.6 27.9ZM64.0 25.4L69.3 35.1L58.7 35.1ZM64.0 32.6L70.2 42.3L57.8 42.3ZM62.7 41.6h2.6V47.0h-2.6Z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" d="M25 47H75V69H25Z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M25 55c13-5 23 3 36-2s14-3 14-3M33 69c9-7 20-5 31-9s11-2 11-2M27 62c9-3 16-1 23-3"/></svg><span class="lt"><span class="est"><span>EST.</span><span>2026</span></span><span class="w">WELGEKOZEN</span><span class="s">COUNTRY LODGE</span></span></a>
+      <div><h5>About</h5><p>A country lodge on Plot 48, Ermelo Road, just outside Piet Retief in Mpumalanga. Garden-view rooms, a studio and executive suites, a pool and quiet verandas between the hills.</p></div>
+      <div><h5>Contact</h5>
+        <a data-cfg="email" href="#"></a><a data-cfg="phone" href="#"></a>
+        <span data-cfg="address"></span>
+        <a href="contact.html#map">Get directions</a></div>
+      <div><h5>Plan your visit</h5><a href="book.html">Make a booking</a><a href="account.html">My bookings</a><a href="events.html">Weddings &amp; events</a><a href="contact.html">Contact us</a></div>
+    </div>
+    <div class="foot-base">
+      <nav aria-label="Policies"><a href="policies.html#house-rules">House rules</a><a href="policies.html#bookings">Bookings &amp; cancellations</a><a href="policies.html#privacy">Privacy (POPIA)</a><a href="policies.html#accessibility">Accessibility</a><a href="admin.html">Staff login</a></nav>
+      <span>© <span id="yr"></span> Welgekozen Country Lodge. All rights reserved. · Developed by <strong>Tee&#39;sTechNet</strong></span>
+    </div>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

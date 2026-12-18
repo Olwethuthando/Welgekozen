@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; media-src 'self'; connect-src 'self' https://formsubmit.co; frame-src https://www.google.com https://maps.google.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Book online · Welgekozen Country Lodge</title>
+<meta name="description" content="Book a stay, day visit, picnic, events room or the Glass Hall at Welgekozen Country Lodge.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Welgekozen Country Lodge – home"><svg viewBox="20 0 60 72" aria-hidden="true" focusable="false"><path fill="currentColor" d="M50.0 2.0L54.4 14.2L45.6 14.2ZM50.0 11.0L55.6 23.1L44.4 23.1ZM50.0 20.0L56.8 32.1L43.2 32.1ZM50.0 29.0L58.0 41.1L42.0 41.1ZM48.7 40.2h2.6V47.0h-2.6ZM36.0 11.0L39.4 20.7L32.6 20.7ZM36.0 18.2L40.4 27.9L31.6 27.9ZM36.0 25.4L41.3 35.1L30.7 35.1ZM36.0 32.6L42.2 42.3L29.8 42.3ZM34.7 41.6h2.6V47.0h-2.6ZM64.0 11.0L67.4 20.7L60.6 20.7ZM64.0 18.2L68.4 27.9L59.6 27.9ZM64.0 25.4L69.3 35.1L58.7 35.1ZM64.0 32.6L70.2 42.3L57.8 42.3ZM62.7 41.6h2.6V47.0h-2.6Z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" d="M25 47H75V69H25Z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M25 55c13-5 23 3 36-2s14-3 14-3M33 69c9-7 20-5 31-9s11-2 11-2M27 62c9-3 16-1 23-3"/></svg><span class="lt"><span class="w">WELGEKOZEN</span><span class="s">COUNTRY LODGE</span></span></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="day-visits.html">Day visits</a><a href="events.html">Weddings &amp; events</a><a href="dining.html">Dining &amp; bar</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="account.html" class="m-only">My bookings</a></nav>
+    <div class="head-cta">
+      <a href="account.html" class="head-link">My bookings</a>
+      <a href="book.html" class="btn btn-gold btn-sm">Book now</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-top"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / Book</div><h1>Book online</h1>
+<p class="lead">Choose what you'd like to book. You'll get a reference number right away, and payment is made at the lodge.</p></div></section>
+<section class="sand" id="book"><div class="wrap">
+<div class="tabs" role="tablist" aria-label="Booking type">
+      <button class="tab" role="tab" data-tab="day" aria-selected="true">Day visit</button>
+      <button class="tab" role="tab" data-tab="picnic" aria-selected="false">Picnic / small event</button>
+      <button class="tab" role="tab" data-tab="stay" aria-selected="false">Overnight stay</button>
+      <button class="tab" role="tab" data-tab="eventsroom" aria-selected="false">Events room</button>
+      <button class="tab" role="tab" data-tab="hall" aria-selected="false">Glass Hall</button>
+      <button class="tab" role="tab" data-tab="enquiry" aria-selected="false">Enquire</button>
+    </div>
+    <div class="book-shell">
+      <form class="panel" id="bookForm" novalidate>
+        <h3 id="formTitle">Reserve a day visit</h3>
+        <p class="note" id="formNote"></p>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="grid">
+          <!-- Booking details -->
+          <div class="field" data-for="day picnic stay eventsroom hall"><label for="f-date" id="dateLabel">Date</label><input type="date" id="f-date" name="date" required><span class="msg"></span></div>
+          <div class="field" data-for="stay"><label for="f-checkout">Check-out</label><input type="date" id="f-checkout" name="checkout"><span class="msg"></span></div>
+          <div class="field" data-for="stay"><label for="f-room">Room</label>
+            <select id="f-room" name="roomType"><option value="exec">Executive Suite</option><option value="studio">Studio with Garden View</option><option value="double">Double Room with Garden View</option></select><span class="msg"></span></div>
+          <div class="field" data-for="day picnic stay"><label for="f-adults">Adults</label><input type="number" id="f-adults" name="adults" min="1" value="2" inputmode="numeric"><span class="msg"></span></div>
+          <div class="field" data-for="day picnic stay"><label for="f-children">Children <small>(under 12)</small></label><input type="number" id="f-children" name="children" min="0" value="0" inputmode="numeric"><span class="msg"></span></div>
+          <div class="field" data-for="picnic"><label for="f-occasion">Occasion <small>(optional)</small></label><input type="text" id="f-occasion" name="occasion" maxlength="80" placeholder="Birthday, family picnic…"><span class="msg"></span></div>
+          <div class="field" data-for="eventsroom hall"><label for="f-event">Type of event</label>
+            <select id="f-event" name="eventType"></select><span class="msg"></span></div>
+          <div class="field" data-for="eventsroom hall"><label for="f-guests">Expected guests</label><input type="number" id="f-guests" name="guests" min="1" value="30" inputmode="numeric"><span class="msg"></span></div>
+          <div class="field" data-for="eventsroom hall"><label for="f-time">Preferred time</label><input type="text" id="f-time" name="time" maxlength="40" placeholder="e.g. 10:00 – 16:00"><span class="msg"></span></div>
+          <div class="field" data-for="eventsroom"><label>Setting</label>
+            <div class="seg"><label><input type="radio" name="setting" value="indoor" checked><span>Indoor</span></label><label><input type="radio" name="setting" value="outdoor"><span>Outdoor</span></label></div></div>
+          <div class="field full" data-for="day picnic stay"><label class="check"><input type="checkbox" name="breakfast" id="f-breakfast"> <span>Add breakfast (R<span data-price="breakfast">150</span> per person<span id="bfNights"></span>)</span></label></div>
+
+          <!-- Enquiry -->
+          <div class="field full" data-for="enquiry"><label for="f-subject">Subject</label>
+            <select id="f-subject" name="subject"><option>General enquiry</option><option>Wedding / Glass Hall</option><option>Events room / meeting</option><option>Accommodation</option><option>Day visits &amp; picnics</option><option>Group or corporate booking</option></select></div>
+
+          <!-- Contact -->
+          <div class="field"><label for="f-name">Full name</label><input type="text" id="f-name" name="name" autocomplete="name" maxlength="80" required><span class="msg"></span></div>
+          <div class="field"><label for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" maxlength="254" required><span class="msg"></span></div>
+          <div class="field"><label for="f-phone">Mobile number</label><input type="tel" id="f-phone" name="phone" autocomplete="tel" maxlength="20" placeholder="082 123 4567"><span class="msg"></span></div>
+          <div class="field full"><label for="f-notes" id="notesLabel">Anything we should know?</label><textarea id="f-notes" name="notes" maxlength="2000"></textarea><span class="msg"></span></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-dark" type="submit" id="submitBtn">Request reservation</button>
+          <span class="note" id="accountHint"><a class="link" href="account.html">Log in</a> to see your bookings later, or book as a guest.</span>
+        </div>
+        <div id="formAlert" role="alert"></div>
+      </form>
+
+      <aside class="summary" aria-live="polite">
+        <h4 id="sumTitle">Your reservation</h4>
+        <div id="sumAvail" class="avail"><span class="dot"></span><span>Choose a date to check availability</span></div>
+        <div id="sumLines"></div>
+        <div class="total"><span>Estimated total</span><b id="sumTotal">R0</b></div>
+        <small id="sumFoot">Payment is made at the lodge on arrival. Your booking is held once the lodge approves it.</small>
+      </aside>
+    </div>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="tagline">Less rush, more sunsets. Your countryside escape starts here.</p>
+    <div class="foot-main">
+      <a href="index.html" class="logo logo-stack" aria-label="Welgekozen Country Lodge – home"><svg viewBox="20 0 60 72" aria-hidden="true" focusable="false"><path fill="currentColor" d="M50.0 2.0L54.4 14.2L45.6 14.2ZM50.0 11.0L55.6 23.1L44.4 23.1ZM50.0 20.0L56.8 32.1L43.2 32.1ZM50.0 29.0L58.0 41.1L42.0 41.1ZM48.7 40.2h2.6V47.0h-2.6ZM36.0 11.0L39.4 20.7L32.6 20.7ZM36.0 18.2L40.4 27.9L31.6 27.9ZM36.0 25.4L41.3 35.1L30.7 35.1ZM36.0 32.6L42.2 42.3L29.8 42.3ZM34.7 41.6h2.6V47.0h-2.6ZM64.0 11.0L67.4 20.7L60.6 20.7ZM64.0 18.2L68.4 27.9L59.6 27.9ZM64.0 25.4L69.3 35.1L58.7 35.1ZM64.0 32.6L70.2 42.3L57.8 42.3ZM62.7 41.6h2.6V47.0h-2.6Z"/><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" d="M25 47H75V69H25Z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M25 55c13-5 23 3 36-2s14-3 14-3M33 69c9-7 20-5 31-9s11-2 11-2M27 62c9-3 16-1 23-3"/></svg><span class="lt"><span class="est"><span>EST.</span><span>2026</span></span><span class="w">WELGEKOZEN</span><span class="s">COUNTRY LODGE</span></span></a>
+      <div><h5>About</h5><p>A country lodge on Plot 48, Ermelo Road, just outside Piet Retief in Mpumalanga. Garden-view rooms, a studio and executive suites, a pool and quiet verandas between the hills.</p></div>
+      <div><h5>Contact</h5>
+        <a data-cfg="email" href="#"></a><a data-cfg="phone" href="#"></a>
+        <span data-cfg="address"></span>
+        <a href="contact.html#map">Get directions</a></div>
+      <div><h5>Plan your visit</h5><a href="book.html">Make a booking</a><a href="account.html">My bookings</a><a href="events.html">Weddings &amp; events</a><a href="contact.html">Contact us</a></div>
+    </div>
+    <div class="foot-base">
+      <nav aria-label="Policies"><a href="policies.html#house-rules">House rules</a><a href="policies.html#bookings">Bookings &amp; cancellations</a><a href="policies.html#privacy">Privacy (POPIA)</a><a href="policies.html#accessibility">Accessibility</a><a href="admin.html">Staff login</a></nav>
+      <span>© <span id="yr"></span> Welgekozen Country Lodge. All rights reserved. · Developed by <strong>Tee&#39;sTechNet</strong></span>
+    </div>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
