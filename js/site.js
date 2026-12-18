@@ -90,7 +90,7 @@
   var GALLERY = [
     ['lounge-main', 'lodge'], ['exec-vanity', 'rooms'], ['bar-1', 'dining'], ['garden', 'garden'], ['lounge-white', 'lodge'], ['exec-bed-1', 'rooms'],
     ['art', 'lodge'], ['dining', 'dining'], ['studio-lounge', 'rooms'], ['venue-hero', 'venue'], ['exec-gown', 'rooms'], ['garden-rooms', 'garden'],
-    ['bar-2', 'dining'], ['exec-seat', 'rooms'], ['front', 'lodge'], ['double-lounge', 'rooms'], ['exec-amenities', 'rooms'], ['pool-night', 'garden'],
+    ['bar-2', 'dining'], ['exec-seat', 'rooms'], ['front', 'lodge'], ['double-lounge', 'rooms'], ['exec-amenities', 'rooms'], ['pool-2026', 'garden'],
     ['exec-headboard-2', 'rooms'], ['studio-bed', 'rooms'], ['exec-bath-2', 'rooms'], ['double-bed', 'rooms'], ['exec-bed-3', 'rooms']
   ];
   function gallery() {
